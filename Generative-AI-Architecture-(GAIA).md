@@ -9,11 +9,12 @@ The Generative AI Architecture was created to help entrepreneurs to build new GA
 
 
 ## Working with GAIA
-To work with GAIA we made available a template in draw.io [here](https://app.diagrams.net/?#Uhttps://user-images.githubusercontent.com/6554581/259867748-8edcf953-c3fd-4dcb-ad24-8c96b3257ba4.png).
+You can start working with GAIA by accessing this template [here](https://app.diagrams.net/?#Uhttps://user-images.githubusercontent.com/6554581/259867748-8edcf953-c3fd-4dcb-ad24-8c96b3257ba4.png).
 
 #Authors
 
 [![Linkedin](https://i.stack.imgur.com/gVE0j.png) Santiago Aragon](https://www.linkedin.com/in/santiago-aragon/)
+
 [![Linkedin](https://i.stack.imgur.com/gVE0j.png) Gigi Wang](https://www.linkedin.com/in/gigiwang/)
 
 # License
