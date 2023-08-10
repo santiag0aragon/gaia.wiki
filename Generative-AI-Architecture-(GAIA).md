@@ -5,5 +5,6 @@ The Generative AI Architecture was created to help entrepreneurs to build new GA
 
 ## GAIA Canvas
 
+![gaia-canvas](https://github.com/santiag0aragon/gaia/assets/6554581/8edcf953-c3fd-4dcb-ad24-8c96b3257ba4)
 
 
