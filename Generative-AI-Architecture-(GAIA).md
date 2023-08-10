@@ -10,3 +10,6 @@ The Generative AI Architecture was created to help entrepreneurs to build new GA
 
 ## Working with GAIA
 To work with GAIA we made available a template in draw.io [here](https://app.diagrams.net/?#Uhttps://user-images.githubusercontent.com/6554581/259867748-8edcf953-c3fd-4dcb-ad24-8c96b3257ba4.png).
+
+# License
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
